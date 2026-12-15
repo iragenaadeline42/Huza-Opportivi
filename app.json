@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Huza Opportivi",
+    "slug": "huza-opportivi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.huzaopportivi.app"
+    }
+  }
+}
